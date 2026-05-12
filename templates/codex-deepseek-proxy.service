@@ -1,0 +1,15 @@
+[Unit]
+Description=Codex DeepSeek Proxy - Responses API to Chat Completions bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/absolute/path/to/codex-deepseek-proxy
+ExecStart=/usr/bin/env node /absolute/path/to/codex-deepseek-proxy/proxy.mjs
+Restart=on-failure
+RestartSec=5
+EnvironmentFile=/absolute/path/to/codex-deepseek-proxy/proxy.env
+
+[Install]
+WantedBy=default.target

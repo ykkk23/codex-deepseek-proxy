@@ -1,0 +1,5 @@
+node_modules/
+.env
+proxy.env
+*.log
+coverage/

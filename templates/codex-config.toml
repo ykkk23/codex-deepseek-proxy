@@ -1,0 +1,30 @@
+# Merge this into ~/.codex/config.toml.
+# Start the proxy first, then run: codex -p deepseek
+
+model_catalog_json = "/absolute/path/to/codex-deepseek-proxy/model-catalog.json"
+
+[profiles.deepseek]
+model = "deepseek-v4-pro"
+model_provider = "deepseek-local"
+model_reasoning_effort = "medium"
+
+[profiles.deepseek.features]
+apps = false
+in_app_browser = false
+
+[model_providers.deepseek-local]
+name = "DeepSeek"
+base_url = "http://127.0.0.1:4446/v1"
+wire_api = "responses"
+env_key = "DEEPSEEK_API_KEY"
+
+[model_properties."deepseek-v4-pro"]
+context_window = 262144
+max_context_window = 1048576
+max_output_tokens = 16384
+supports_parallel_tool_calls = true
+supports_reasoning_summaries = true
+supports_tool_calls = true
+supports_vision = false
+input_modalities = ["text"]
+output_modalities = ["text"]

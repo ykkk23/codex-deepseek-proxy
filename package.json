@@ -1,0 +1,25 @@
+{
+  "name": "codex-deepseek-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Responses API bridge for using DeepSeek with OpenAI Codex CLI.",
+  "type": "module",
+  "bin": {
+    "codex-deepseek-proxy": "./proxy.mjs"
+  },
+  "scripts": {
+    "start": "node proxy.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "codex",
+    "deepseek",
+    "responses-api",
+    "chat-completions"
+  ],
+  "license": "MIT"
+}

@@ -4,6 +4,10 @@ Local Responses API bridge for using DeepSeek with OpenAI Codex CLI.
 
 This is not an official OpenAI or DeepSeek project.
 
+GitHub:
+
+- https://github.com/ykkk23/codex-deepseek-proxy
+
 ## What It Does
 
 Codex CLI expects an OpenAI-compatible Responses API provider. DeepSeek's

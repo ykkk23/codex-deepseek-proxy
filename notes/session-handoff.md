@@ -11,6 +11,16 @@ This project is the productized copy of the working local service at:
 The service directory remains the stable machine-specific runtime. This project
 directory is the publishable product workspace.
 
+GitHub repository:
+
+- https://github.com/ykkk23/codex-deepseek-proxy
+
+Current git state:
+
+- local branch: `main`
+- remote: `origin`
+- latest pushed commit: `0c42950 Initial productized proxy`
+
 ## What Exists
 
 - `proxy.mjs`
@@ -61,9 +71,8 @@ npm run check
 
 ## Next Steps
 
-1. Let the user create the Git repository.
-2. Decide whether the package should remain `private: true` or be prepared for
+1. Decide whether the package should remain `private: true` or be prepared for
    npm/GitHub release.
-3. Review README on a clean machine or clean shell.
-4. Consider adding one more mock test for non-streaming tool-call output.
-5. After Git repo is established, add a small release checklist.
+2. Review README on a clean machine or clean shell.
+3. Consider adding one more mock test for non-streaming tool-call output.
+4. Add a small release checklist.
